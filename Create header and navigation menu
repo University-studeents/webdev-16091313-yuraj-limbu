@@ -1,0 +1,34 @@
+<!-- Navigation -->
+    <header>
+        <div class="nav-shell">
+
+            <button class="logo" data-page="home">
+                <span class="logo-mark">🌿</span>
+
+                <span>
+                    <strong>Community</strong>
+                    <small>Wellbeing Hub</small>
+                </span>
+            </button>
+
+            <nav id="navigation" aria-label="Main navigation">
+                <button data-page="home">Home</button>
+                <button data-page="services">Services</button>
+                <button data-page="activities">Events</button>
+                <button data-page="stories">Community News</button>
+                <button data-page="support">Contact</button>
+            </nav>
+
+            <button class="nav-cta" data-page="activities">
+                Book an Activity
+            </button>
+
+            <button class="menu-button" id="menu-button"
+                aria-label="Open menu"
+                aria-controls="navigation"
+                aria-expanded="false">
+                ☰
+            </button>
+
+        </div>
+    </header>
