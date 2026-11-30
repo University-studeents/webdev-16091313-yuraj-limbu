@@ -1,0 +1,8 @@
+  <!-- Accessibility -->
+    <a href="#main" class="skip-link">Skip to main content</a>
+
+    <!-- Top information bar -->
+    <div class="notice">
+        <span>Free local support for everyone in Coventry</span>
+        <span>Need help now? Example: 0800 123 4567</span>
+    </div>
