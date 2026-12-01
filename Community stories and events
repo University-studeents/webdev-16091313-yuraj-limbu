@@ -1,0 +1,171 @@
+
+<!-- Featured Community Story -->
+
+<section class="story-feature">
+
+    <div class="container split">
+
+        <img src="images/community.png"
+            alt="A group of people spending time together"
+            loading="lazy">
+
+        <div>
+
+            <p class="eyebrow">Community Stories</p>
+
+            <h2>Local Voices and Success Stories</h2>
+
+            <blockquote>
+                “I came for a cup of tea. I found a
+                whole new circle of friends.”
+            </blockquote>
+
+            <p>
+                After moving to Coventry, Margaret felt
+                isolated. A community group helped her
+                reconnect and feel at home again.
+            </p>
+
+            <small>Illustrative community story</small>
+
+            <br><br>
+
+            <button class="button coral" data-page="stories">
+                Read Community News →
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Upcoming Events -->
+
+<section class="section container">
+
+    <p class="eyebrow">Community activities</p>
+
+    <div class="section-heading">
+
+        <h2>Discover What's On</h2>
+
+        <button class="text-link" data-page="activities">
+            See all events →
+        </button>
+
+    </div>
+
+    <div class="activity-grid">
+
+        <!-- Walking Activity -->
+
+        <article class="activity-card">
+
+            <img src="images/walking.png"
+                alt="Outdoor walking activity"
+                loading="lazy">
+
+            <div class="activity-body">
+
+                <h3>Greenway Wellbeing Walk</h3>
+
+                <p>10:00 – 11:15</p>
+
+                <p>War Memorial Park</p>
+
+                <p>Free activity</p>
+
+                <button class="button secondary"
+                    data-book="Greenway Wellbeing Walk">
+                    Book Now
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- Cooking Activity -->
+
+        <article class="activity-card">
+
+            <img src="images/cooking.png"
+                alt="Cooking activity"
+                loading="lazy">
+
+            <div class="activity-body">
+
+                <h3>Community Cook &amp; Share</h3>
+
+                <p>17:30 – 19:30</p>
+
+                <p>Foleshill Community Centre</p>
+
+                <p>Free activity</p>
+
+                <button class="button secondary"
+                    data-book="Community Cook &amp; Share">
+                    Book Now
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- Yoga Activity -->
+
+        <article class="activity-card">
+
+            <img src="images/yoga.png"
+                alt="Yoga exercise class"
+                loading="lazy">
+
+            <div class="activity-body">
+
+                <h3>Gentle Yoga for Beginners</h3>
+
+                <p>11:00 – 12:00</p>
+
+                <p>Central Library</p>
+
+                <p>Free activity</p>
+
+                <button class="button secondary"
+                    data-book="Gentle Yoga for Beginners">
+                    Book Now
+                </button>
+
+            </div>
+
+        </article>
+
+    </div>
+
+    <p class="demo-note">
+        Example events for demonstration.
+    </p>
+
+</section>
+
+
+<!-- Contact Call to Action -->
+
+<section class="cta">
+
+    <div class="container">
+
+        <h2>Need Help? We're Here for You</h2>
+
+        <p>Find support that suits your needs.</p>
+
+        <button class="button coral" data-page="support">
+            Contact our team →
+        </button>
+
+    </div>
+
+</section>
+
