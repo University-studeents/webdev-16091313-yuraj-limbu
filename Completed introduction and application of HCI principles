@@ -1,0 +1,30 @@
+Introduction
+User-computer interaction (HCI) is extremely significant in order for digital systems to be accessible, productive, and very simple for user interaction. ThriveLocal is the community-based prototype of a wellbeing website that would assist Coventry inhabitants to gain access to the appropriate social support, local events and wellbeing facilities.
+ThriveLocal will be beneficial for people of all ages, levels of abilities, and digital knowledge due to effective navigation, responsive layouts and interaction facilities. ThriveLocal was created in Figma and implemented in HTML, CSS and JavaScript.
+The given report considers the usage of HCI, usability, justifies a selected interface, evaluates the usability and accessibility of the prototype, and critically describes the achievements, limitations and future improvement possibilities of the website.
+
+1.Application of HCI and Usability Principles
+Human-Computer Interaction (HCI) is defined as the study of methods for developing interactive systems that cater for user needs and enhance usability, accessibility and usability of products through design considerations. Several theoretical models are applied while designing ThriveLocal. These models include User-Centred Design (UCD), Nielsen's Heuristics, and the Cognitive Load Theory amongst others. These principles shaped the look and functionality of the website in the design process.
+User-Centred Design involves ensuring users' needs are the key consideration when it comes to the development of products. ISO (2019) defined this process as one that requires identifying user requirements, developing possible design models and continuously assessing, and refining products. The ThriveLocal website was targeted for users with different ages and different level of digital experience such as elderly and parents. Therefore, a Guided Journey approach was selected so that navigation was not a problem to users..Buttons, like Explore services and Find events, made navigation and information retrieval easy for users.
+According to Nielsen (1994), there are 10 usability heuristics that are important in usability development and evaluation. ThriveLocal used a number of these principles to enhance interaction with the system.
+Table 1: Application of Nielsen's usability heuristics in ThriveLocal
+Usability principle	Application in ThriveLocal
+Visibility of system status	Booking confirmation messages and search results.
+Consistency and standards	Consistent colours, typography and button styles.
+Error prevention	Required form fields and email validation.
+Recognition rather than recall	Visible navigation labels, icons and service categories.
+User control and freedom	Closing booking popups and navigating between pages.
+Match between system and the real world	Familiar language and understandable instructions.
+Aesthetic and minimalist design	Organised cards, whitespace and structured content.
+
+Cognitive Load Theory argues that an overloading of an individual with information, combined with the complexity of some tasks increases the workload on human working memory (Sweller, 1988). In developing ThriveLocal's interface, the theory was used to influence the way in which the site's interface was structured. The use of card-based interface, brief explanations, symbols which hold a specific meaning and expandable information sections was used to provide information in groups for easier use. Through this, the organisation reduced the decisions users need to make by making the Guided Journey section offer two pathways - support for wellbeing, and community events and activities.
+Accessibility was also important for consideration when developing this platform. The Web Content Accessibility Guidelines (WCAG) 2.2 advise that content should be perceivable, operable, understandable and robust to comply (W3C, 2023). ThriveLocal includes alternative text, descriptive form labels, visible focus indicators and a skip-to-main content link. A reduced-motion support feature was implemented to help with those who do not have the ability to cope with motion. Nonetheless, this does not guarantee total accessibility compliance with WCAG and requires further accessibility evaluation.
+
+A responsive design with CSS Grid, Flexbox and media queries was incorporated to enable the service cards to appear in a number of layouts depending on what device was being used; for instance, three columns on the desktop and two columns on the tablet screen. A hamburger menu was introduced on smaller screens to preserve structure and provide mobile navigation options.
+
+JavaScript enables interactivity via searching for service, event filtering, browsing the site and booking a demo form. Form validation prevents submission without completion while confirmation alerts users of what happened. The prototype, though not connected to a backend database, displays all that was intended to happen on the system in the first place.
+In general, the use of principles of human-computer interaction (HCI) and usability contributes to the construction of an inclusive, consistent and intuitive website. These design choices aim at enhancing user satisfaction, mitigating users’ interaction-related challenges, and ensuring accessibility of community wellbeing resources to a broad audience.
+
+
+
+
