@@ -1,0 +1,364 @@
+
+<!-- EVENTS PAGE -->
+
+<div class="page" id="activities" hidden>
+
+    <!-- Page Introduction -->
+
+    <section class="page-hero">
+
+        <div class="container">
+
+            <p class="eyebrow">Community Activities</p>
+
+            <h1>Explore Upcoming Events</h1>
+
+            <p>
+                Meet new people, discover new interests
+                and improve your wellbeing.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Event Directory -->
+
+    <section class="section container">
+
+        <label for="activity-search">Search events</label>
+
+        <input type="search" id="activity-search"
+            placeholder="Search community activities">
+
+        <p id="activity-status" role="status"></p>
+
+        <h2>Upcoming Activities</h2>
+
+        <div class="activity-grid">
+
+            <!-- Event 1 -->
+
+            <article class="activity-card">
+
+                <div class="activity-body">
+
+                    <h3>Greenway Wellbeing Walk</h3>
+
+                    <p>Time: 10:00 – 11:15</p>
+
+                    <p>Location: War Memorial Park</p>
+
+                    <p>Free activity</p>
+
+                    <button class="button secondary"
+                        data-book="Greenway Wellbeing Walk">
+                        Book Now
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- Event 2 -->
+
+            <article class="activity-card">
+
+                <div class="activity-body">
+
+                    <h3>Community Cook &amp; Share</h3>
+
+                    <p>Time: 17:30 – 19:30</p>
+
+                    <p>Location: Foleshill Community Centre</p>
+
+                    <p>Free activity</p>
+
+                    <button class="button secondary"
+                        data-book="Community Cook &amp; Share">
+                        Book Now
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- Event 3 -->
+
+            <article class="activity-card">
+
+                <div class="activity-body">
+
+                    <h3>Gentle Yoga for Beginners</h3>
+
+                    <p>Time: 11:00 – 12:00</p>
+
+                    <p>Location: Central Library</p>
+
+                    <p>Free activity</p>
+
+                    <button class="button secondary"
+                        data-book="Gentle Yoga for Beginners">
+                        Book Now
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- Event 4 -->
+
+            <article class="activity-card">
+
+                <div class="activity-body">
+
+                    <h3>Creative Confidence Workshop</h3>
+
+                    <p>Time: 13:00 – 15:00</p>
+
+                    <p>Location: The Herbert</p>
+
+                    <p>Free activity</p>
+
+                    <button class="button secondary"
+                        data-book="Creative Confidence Workshop">
+                        Book Now
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- Event 5 -->
+
+            <article class="activity-card">
+
+                <div class="activity-body">
+
+                    <h3>Family Nature Morning</h3>
+
+                    <p>Time: 10:30 – 12:30</p>
+
+                    <p>Location: Allesley Park</p>
+
+                    <p>Free activity</p>
+
+                    <button class="button secondary"
+                        data-book="Family Nature Morning">
+                        Book Now
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- Event 6 -->
+
+            <article class="activity-card">
+
+                <div class="activity-body">
+
+                    <h3>Tea, Tech &amp; a Friendly Chat</h3>
+
+                    <p>Time: 14:00 – 15:30</p>
+
+                    <p>Location: Stoke Library</p>
+
+                    <p>Free activity</p>
+
+                    <button class="button secondary"
+                        data-book="Tea, Tech &amp; a Friendly Chat">
+                        Book Now
+                    </button>
+
+                </div>
+
+            </article>
+
+        </div>
+
+        <p class="demo-note">
+            All event listings are for demonstration purposes.
+        </p>
+
+    </section>
+
+</div>
+
+
+<!-- BOOKING POPUP -->
+
+<dialog id="booking-dialog"
+    aria-labelledby="booking-heading">
+
+    <button type="button" id="close-booking"
+        class="close-button"
+        aria-label="Close booking form">
+        ×
+    </button>
+
+    <p class="eyebrow">Free Community Activity</p>
+
+    <h2 id="booking-heading">Register Your Interest</h2>
+
+    <p id="booking-event"></p>
+
+    <p class="demo-note">
+        Demonstration booking only.
+        Please use test details.
+    </p>
+
+    <form id="booking-form">
+
+        <label for="booking-name">Full Name</label>
+
+        <input type="text" id="booking-name"
+            name="name"
+            placeholder="Enter your name"
+            required>
+
+
+        <label for="booking-email">Email Address</label>
+
+        <input type="email" id="booking-email"
+            name="email"
+            placeholder="Enter your email"
+            required>
+
+
+        <label for="booking-phone">
+            Phone Number (Optional)
+        </label>
+
+        <input type="tel" id="booking-phone"
+            name="phone"
+            placeholder="Enter your phone number">
+
+
+        <label class="checkbox-row">
+
+            <input type="checkbox"
+                id="booking-consent" required>
+
+            I agree to this demonstration registration.
+
+        </label>
+
+
+        <button type="submit" class="button primary">
+            Reserve My Place
+        </button>
+
+    </form>
+
+    <!-- Booking Confirmation -->
+
+    <div id="booking-success" role="status" hidden>
+
+        <h2>✓ Registration Complete</h2>
+
+        <p>
+            Your demonstration booking was successful.
+            No real reservation has been made.
+        </p>
+
+        <button type="button" id="booking-done"
+            class="button primary">
+            Done
+        </button>
+
+    </div>
+
+</dialog>
+
+<!-- BOOKING POPUP -->
+
+<dialog id="booking-dialog"
+    aria-labelledby="booking-heading">
+
+    <button type="button" id="close-booking"
+        class="close-button"
+        aria-label="Close booking form">
+        ×
+    </button>
+
+    <p class="eyebrow">Free Community Activity</p>
+
+    <h2 id="booking-heading">Register Your Interest</h2>
+
+    <p id="booking-event"></p>
+
+    <p class="demo-note">
+        Demonstration booking only.
+        Please use test details.
+    </p>
+
+    <form id="booking-form">
+
+        <label for="booking-name">Full Name</label>
+
+        <input type="text" id="booking-name"
+            name="name"
+            placeholder="Enter your name"
+            required>
+
+
+        <label for="booking-email">Email Address</label>
+
+        <input type="email" id="booking-email"
+            name="email"
+            placeholder="Enter your email"
+            required>
+
+
+        <label for="booking-phone">
+            Phone Number (Optional)
+        </label>
+
+        <input type="tel" id="booking-phone"
+            name="phone"
+            placeholder="Enter your phone number">
+
+
+        <label class="checkbox-row">
+
+            <input type="checkbox"
+                id="booking-consent" required>
+
+            I agree to this demonstration registration.
+
+        </label>
+
+
+        <button type="submit" class="button primary">
+            Reserve My Place
+        </button>
+
+    </form>
+
+    <!-- Booking Confirmation -->
+
+    <div id="booking-success" role="status" hidden>
+
+        <h2>✓ Registration Complete</h2>
+
+        <p>
+            Your demonstration booking was successful.
+            No real reservation has been made.
+        </p>
+
+        <button type="button" id="booking-done"
+            class="button primary">
+            Done
+        </button>
+
+    </div>
+
+</dialog>
+
