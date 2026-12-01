@@ -1,0 +1,134 @@
+
+<!-- Guided Journey -->
+
+<section class="quick-search">
+
+    <div class="container search-panel">
+
+        <div>
+
+            <p class="eyebrow">
+                A simple guided journey
+            </p>
+
+            <h2>Your Path to Wellbeing</h2>
+
+            <p class="journey-copy">
+                Choose what matters most today and we'll
+                help you find a useful next step.
+            </p>
+
+        </div>
+
+        <div class="search-actions">
+
+            <button data-page="services">
+
+                <span class="mini-icon">♡</span>
+
+                I need help with my wellbeing
+
+                <span>→</span>
+
+            </button>
+
+            <button data-page="activities">
+
+                <span class="mini-icon">▦</span>
+
+                I want to connect and get active
+
+                <span>→</span>
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Homepage Services -->
+
+<section class="section container">
+
+    <p class="eyebrow">
+        Support for everyday life
+    </p>
+
+    <div class="section-heading">
+
+        <h2>Ways We Can Help</h2>
+
+        <button class="text-link" data-page="services">
+            View all services →
+        </button>
+
+    </div>
+
+    <div class="service-grid">
+
+        <!-- Mental Health Card -->
+
+        <article class="service-card card-1">
+
+            <span class="card-icon">♡</span>
+
+            <h3>Mental Health Support</h3>
+
+            <p>
+                Confidential advice and practical support
+                for your emotional wellbeing.
+            </p>
+
+            <button class="text-link" data-page="services">
+                Learn more →
+            </button>
+
+        </article>
+
+
+        <!-- Physical Wellbeing Card -->
+
+        <article class="service-card card-2">
+
+            <span class="card-icon">🌿</span>
+
+            <h3>Physical Wellbeing</h3>
+
+            <p>
+                Walking groups, exercise classes and
+                activities for different abilities.
+            </p>
+
+            <button class="text-link" data-page="services">
+                Learn more →
+            </button>
+
+        </article>
+
+
+        <!-- Family Support Card -->
+
+        <article class="service-card card-3">
+
+            <span class="card-icon">♧</span>
+
+            <h3>Family and Parenting Support</h3>
+
+            <p>
+                Guidance and activities for parents,
+                carers and the whole family.
+            </p>
+
+            <button class="text-link" data-page="services">
+                Learn more →
+            </button>
+
+        </article>
+
+    </div>
+
+</section>
+
