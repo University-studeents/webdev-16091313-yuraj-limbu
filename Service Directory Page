@@ -1,0 +1,172 @@
+
+<!-- SERVICES PAGE -->
+
+<div class="page" id="services" hidden>
+
+    <!-- Page Introduction -->
+
+    <section class="page-hero">
+
+        <div class="container">
+
+            <p class="eyebrow">Our Services</p>
+
+            <h1>Support for Every Step</h1>
+
+            <p>
+                Find support for your mental, physical
+                and social wellbeing.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Service Directory -->
+
+    <section class="section container">
+
+        <label for="service-search">Search services</label>
+
+        <input type="search" id="service-search"
+            placeholder="Search services or support needs">
+
+        <p id="service-status" role="status"></p>
+
+        <h2>Available Services</h2>
+
+        <div class="service-grid">
+
+            <!-- Mental Health -->
+
+            <article class="service-detail">
+
+                <h3>Mental Health Support</h3>
+
+                <p>Emotional wellbeing and counselling support.</p>
+
+                <details>
+                    <summary>Learn more</summary>
+                    <p>Talking therapies and wellbeing groups.</p>
+                </details>
+
+            </article>
+
+
+            <!-- Physical Activity -->
+
+            <article class="service-detail">
+
+                <h3>Physical Activity and Fitness</h3>
+
+                <p>Walking groups, yoga and fitness activities.</p>
+
+                <details>
+                    <summary>Learn more</summary>
+                    <p>Activities suitable for different abilities.</p>
+                </details>
+
+            </article>
+
+
+            <!-- Family Support -->
+
+            <article class="service-detail">
+
+                <h3>Family and Parenting Support</h3>
+
+                <p>Practical guidance for parents and carers.</p>
+
+                <details>
+                    <summary>Learn more</summary>
+                    <p>Parenting workshops and family activities.</p>
+                </details>
+
+            </article>
+
+
+            <!-- Social Connection -->
+
+            <article class="service-detail">
+
+                <h3>Social Connection</h3>
+
+                <p>Meet new people and reduce social isolation.</p>
+
+                <details>
+                    <summary>Learn more</summary>
+                    <p>Community meetings and social clubs.</p>
+                </details>
+
+            </article>
+
+
+            <!-- Healthy Living -->
+
+            <article class="service-detail">
+
+                <h3>Healthy Living and Nutrition</h3>
+
+                <p>Support with healthy food and daily habits.</p>
+
+                <details>
+                    <summary>Learn more</summary>
+                    <p>Nutrition advice and cooking workshops.</p>
+                </details>
+
+            </article>
+
+
+            <!-- Age Group Support -->
+
+            <article class="service-detail">
+
+                <h3>Youth and Older Adult Support</h3>
+
+                <p>Inclusive support for different age groups.</p>
+
+                <details>
+                    <summary>Learn more</summary>
+                    <p>Social activities and independent living support.</p>
+                </details>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- Frequently Asked Questions -->
+
+    <section class="section container faq-section">
+
+        <h2>Frequently Asked Questions</h2>
+
+        <details>
+
+            <summary>Are the services free?</summary>
+
+            <p>Most example services are free of charge.</p>
+
+        </details>
+
+        <details>
+
+            <summary>Do I need a referral?</summary>
+
+            <p>Most example services can be accessed directly.</p>
+
+        </details>
+
+        <details>
+
+            <summary>Can someone help me choose a service?</summary>
+
+            <p>Visit our contact page to explore support options.</p>
+
+        </details>
+
+    </section>
+
+</div>
