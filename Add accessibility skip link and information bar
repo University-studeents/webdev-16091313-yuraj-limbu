@@ -1,8 +1,64 @@
-  <!-- Accessibility -->
-    <a href="#main" class="skip-link">Skip to main content</a>
 
-    <!-- Top information bar -->
-    <div class="notice">
-        <span>Free local support for everyone in Coventry</span>
-        <span>Need help now? Example: 0800 123 4567</span>
+<main id="main" tabindex="-1">
+
+    <!-- Homepage -->
+
+    <div class="page" id="home">
+
+        <!-- Hero Section -->
+
+        <section class="hero">
+
+            <div class="container hero-content">
+
+                <p class="eyebrow">
+                    Welcome to ThriveLocal
+                </p>
+
+                <h1>
+                    Live Better.<br>
+                    Feel Stronger.<br>
+                    <span>Thrive Together.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Discover local services, build meaningful
+                    connections and take positive steps towards
+                    a healthier and happier life with ThriveLocal.
+                </p>
+
+                <!-- Hero Buttons -->
+
+                <div class="button-row">
+
+                    <button class="button coral"
+                        data-page="services">
+                        Explore Services →
+                    </button>
+
+                    <button class="button ghost"
+                        data-page="activities">
+                        Find Events
+                    </button>
+
+                </div>
+
+                <!-- Trust Information -->
+
+                <div class="trust-row">
+
+                    <span>✓ Free to use</span>
+
+                    <span>✓ Local &amp; confidential</span>
+
+                    <span>✓ No referral needed</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
     </div>
+
+</main>
