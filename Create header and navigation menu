@@ -1,34 +1,83 @@
-<!-- Navigation -->
-    <header>
-        <div class="nav-shell">
 
-            <button class="logo" data-page="home">
-                <span class="logo-mark">🌿</span>
+<!-- Accessibility -->
 
-                <span>
-                    <strong>Community</strong>
-                    <small>Wellbeing Hub</small>
-                </span>
+<a href="#main" class="skip-link">
+    Skip to main content
+</a>
+
+<!-- Top Information Bar -->
+
+<div class="notice">
+
+    <span>Free local support for everyone in Coventry</span>
+
+    <span>☎ Example contact: 0800 123 4567</span>
+
+</div>
+
+<!-- Header and Navigation -->
+
+<header>
+
+    <div class="nav-shell">
+
+        <!-- Website Logo -->
+
+        <button class="logo" data-page="home">
+
+            <span class="logo-mark" aria-hidden="true">✦</span>
+
+            <span>
+                <strong>ThriveLocal</strong>
+                <small>Community Wellbeing</small>
+            </span>
+
+        </button>
+
+        <!-- Navigation Menu -->
+
+        <nav id="navigation" aria-label="Main navigation">
+
+            <button data-page="home" class="active">
+                Home
             </button>
 
-            <nav id="navigation" aria-label="Main navigation">
-                <button data-page="home">Home</button>
-                <button data-page="services">Services</button>
-                <button data-page="activities">Events</button>
-                <button data-page="stories">Community News</button>
-                <button data-page="support">Contact</button>
-            </nav>
-
-            <button class="nav-cta" data-page="activities">
-                Book an Activity
+            <button data-page="services">
+                Services
             </button>
 
-            <button class="menu-button" id="menu-button"
-                aria-label="Open menu"
-                aria-controls="navigation"
-                aria-expanded="false">
-                ☰
+            <button data-page="activities">
+                Events
             </button>
 
-        </div>
-    </header>
+            <button data-page="stories">
+                Community News
+            </button>
+
+            <button data-page="support">
+                Contact
+            </button>
+
+        </nav>
+
+        <!-- Booking Button -->
+
+        <button class="nav-cta" data-page="activities">
+            Book an Activity
+        </button>
+
+        <!-- Mobile Menu Button -->
+
+        <button id="menu-button"
+            class="menu-button"
+            aria-label="Open menu"
+            aria-controls="navigation"
+            aria-expanded="false">
+
+            ☰
+
+        </button>
+
+    </div>
+
+</header>
