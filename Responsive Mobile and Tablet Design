@@ -1,0 +1,300 @@
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+/* Tablets and Smaller Laptops */
+
+@media (max-width: 1024px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .nav-shell {
+        width: 92%;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    nav button {
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 550px;
+    }
+
+    .service-grid,
+    .activity-grid,
+    .story-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .search-panel {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* =========================
+   TABLET NAVIGATION
+========================= */
+
+@media (max-width: 950px) {
+
+    .nav-shell {
+        min-height: 75px;
+    }
+
+    .menu-button {
+        display: block;
+        min-width: 44px;
+        min-height: 44px;
+    }
+
+    .nav-cta {
+        display: none;
+    }
+
+    #navigation {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--white);
+        padding: 20px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+        box-shadow: var(--shadow);
+        max-height: 70vh;
+        overflow-y: auto;
+    }
+
+    #navigation.open {
+        display: flex;
+    }
+
+    #navigation button {
+        width: 100%;
+        text-align: left;
+        padding: 14px;
+        border-radius: 8px;
+        background: var(--light);
+    }
+
+    #navigation button.active {
+        background: #E2EBF6;
+        color: var(--navy);
+    }
+
+    #navigation button::after {
+        display: none;
+    }
+
+    .split {
+        gap: 25px;
+    }
+
+}
+
+
+/* =========================
+   MOBILE PHONE DESIGN
+========================= */
+
+@media (max-width: 600px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .notice {
+        flex-direction: column;
+        text-align: center;
+        gap: 3px;
+        font-size: 11px;
+        padding: 8px 10px;
+    }
+
+    .logo strong {
+        font-size: 20px;
+    }
+
+    .logo small {
+        font-size: 11px;
+    }
+
+    .logo-mark {
+        width: 42px;
+        height: 42px;
+    }
+
+    /* Mobile Typography */
+
+    h1 {
+        font-size: 34px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+    h3 {
+        font-size: 20px;
+    }
+
+    .section {
+        padding: 40px 0;
+    }
+
+    /* Mobile Hero */
+
+    .hero {
+        min-height: 550px;
+        padding: 40px 0;
+
+        background:
+            linear-gradient(
+                rgba(23, 45, 70, 0.85),
+                rgba(23, 45, 70, 0.80)
+            ),
+            url("images/community.png");
+
+        background-size: cover;
+        background-position: center;
+    }
+
+    .hero h1 {
+        font-size: clamp(32px, 9vw, 42px);
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+    .button-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .button-row .button {
+        width: 100%;
+    }
+
+    .trust-row {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 25px;
+    }
+
+    /* Single Column Layouts */
+
+    .service-grid,
+    .activity-grid,
+    .story-grid,
+    .contact-grid,
+    .footer-grid,
+    .search-panel,
+    .search-actions,
+    .split {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    /* Mobile Cards */
+
+    .service-card,
+    .service-detail,
+    .contact-card {
+        padding: 22px;
+    }
+
+    .activity-card img,
+    .story-card img {
+        height: 200px;
+    }
+
+    .split img {
+        height: 230px;
+    }
+
+    .story-feature {
+        padding: 40px 0;
+    }
+
+    .story-feature blockquote {
+        font-size: 20px;
+    }
+
+    /* Inner Pages */
+
+    .page-hero {
+        padding: 40px 0;
+    }
+
+    .page-hero h1 {
+        font-size: 32px;
+    }
+
+    .cta {
+        padding: 40px 0;
+    }
+
+    .cta h2 {
+        font-size: 26px;
+    }
+
+    /* Mobile Booking Popup */
+
+    #booking-dialog {
+        padding: 22px;
+    }
+
+    #booking-dialog h2 {
+        font-size: 24px;
+    }
+
+    /* Mobile Footer */
+
+    .footer {
+        padding-top: 35px;
+    }
+
+    .footer-grid {
+        gap: 25px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
+
+
+/* Prevent Long Text from Causing Overflow */
+
+.service-card,
+.service-detail,
+.activity-card,
+.story-card,
+.contact-card,
+.footer-grid > div {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
