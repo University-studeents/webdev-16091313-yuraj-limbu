@@ -1,0 +1,161 @@
+
+/* =========================
+   ADVANCED VISUAL EFFECTS
+========================= */
+
+/* Enhanced Shadows */
+
+.service-card,
+.activity-card,
+.story-card,
+.contact-card,
+.service-detail {
+    box-shadow: 0 8px 25px rgba(23, 45, 70, 0.10);
+}
+
+.service-card:hover,
+.activity-card:hover,
+.story-card:hover,
+.service-detail:hover {
+    box-shadow: 0 20px 40px rgba(23, 45, 70, 0.20);
+}
+
+
+/* =========================
+   ENTRANCE ANIMATIONS
+========================= */
+
+@keyframes fadeUp {
+
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+.hero .eyebrow {
+    animation: fadeUp 0.6s ease both;
+}
+
+.hero h1 {
+    animation: fadeUp 0.8s ease 0.2s both;
+}
+
+.hero-description {
+    animation: fadeUp 0.8s ease 0.4s both;
+}
+
+.hero .button-row {
+    animation: fadeUp 0.8s ease 0.6s both;
+}
+
+.trust-row {
+    animation: fadeUp 0.8s ease 0.8s both;
+}
+
+
+/* =========================
+   FLOATING LOGO EFFECT
+========================= */
+
+@keyframes floatIcon {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-5px);
+    }
+
+}
+
+.logo:hover .logo-mark,
+.service-card:hover .card-icon {
+    animation: floatIcon 0.8s ease;
+}
+
+
+/* =========================
+   SCROLL REVEAL EFFECT
+========================= */
+
+/* Activated later through JavaScript */
+
+.reveal {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.reveal.reveal-pending {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease,
+                transform 0.7s ease;
+}
+
+.reveal.reveal-pending.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* =========================
+   BOOKING POPUP ANIMATION
+========================= */
+
+@keyframes popupEntrance {
+
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+}
+
+#booking-dialog[open] {
+    animation: popupEntrance 0.3s ease;
+}
+
+
+/* =========================
+   TEXT SELECTION
+========================= */
+
+::selection {
+    background: var(--gold);
+    color: var(--navy);
+}
+
+
+/* =========================
+   REDUCED MOTION SUPPORT
+========================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+
+    .reveal.reveal-pending {
+        opacity: 1;
+        transform: none;
+    }
+
+}
