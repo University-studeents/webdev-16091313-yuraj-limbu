@@ -1,0 +1,167 @@
+
+/* =========================
+   GUIDED JOURNEY
+========================= */
+
+.quick-search {
+    background: var(--light);
+    padding: 40px 0;
+}
+
+.search-panel {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    align-items: center;
+    gap: 30px;
+}
+
+.journey-copy {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+.search-actions {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.search-actions button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    background: var(--white);
+    color: var(--navy);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    font-weight: 600;
+    text-align: left;
+    box-shadow: var(--shadow);
+    transition: all 0.3s ease;
+}
+
+.search-actions button:hover {
+    transform: translateY(-5px);
+    border-color: var(--blue);
+    background: #E2EBF6;
+}
+
+.mini-icon {
+    font-size: 25px;
+    color: var(--blue);
+}
+
+
+/* =========================
+   SECTION HEADINGS
+========================= */
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.text-link {
+    background: none;
+    border: none;
+    color: var(--blue);
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.text-link:hover {
+    color: var(--navy);
+    text-decoration: underline;
+}
+
+
+/* =========================
+   SERVICE CARDS
+========================= */
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.service-card {
+    padding: 30px;
+    border-radius: 18px;
+    border-top: 5px solid var(--blue);
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    transition: all 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(23, 45, 70, 0.18);
+}
+
+/* Mental Health Card */
+
+.card-1 {
+    background: linear-gradient(
+        135deg, #E2EBF6, #F8FAFC
+    );
+    border-top-color: var(--blue);
+}
+
+/* Physical Wellbeing Card */
+
+.card-2 {
+    background: linear-gradient(
+        135deg, #FFF4D6, #FFFCF3
+    );
+    border-top-color: #D4A017;
+}
+
+/* Family Support Card */
+
+.card-3 {
+    background: linear-gradient(
+        135deg, #E9E8F5, #F8F7FC
+    );
+    border-top-color: #7775A8;
+}
+
+/* Service Icons */
+
+.card-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    background: var(--white);
+    color: var(--blue);
+    border-radius: 14px;
+    font-size: 28px;
+    margin-bottom: 22px;
+    box-shadow: 0 4px 12px rgba(23, 45, 70, 0.08);
+}
+
+.service-card h3 {
+    color: var(--navy);
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: var(--muted);
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.service-card .text-link {
+    margin-top: auto;
+}
