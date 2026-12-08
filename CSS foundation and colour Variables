@@ -1,0 +1,119 @@
+
+/* ThriveLocal Website Styles */
+
+/* Colour Variables */
+
+:root {
+    --navy: #172D46;
+    --blue: #315B83;
+    --gold: #FFD166;
+    --white: #FFFFFF;
+    --light: #F1F5F9;
+    --text: #172D46;
+    --muted: #475569;
+    --border: #D4DFEA;
+
+    --radius: 12px;
+    --shadow: 0 8px 25px rgba(23, 45, 70, 0.12);
+}
+
+/* General Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: var(--white);
+    color: var(--text);
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* General Layout */
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section {
+    padding: 70px 0;
+}
+
+/* Typography */
+
+h1, h2, h3 {
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 48px;
+}
+
+h2 {
+    font-size: 32px;
+}
+
+h3 {
+    font-size: 22px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+.eyebrow {
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* Images */
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* General Buttons and Links */
+
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+a {
+    color: var(--blue);
+}
+
+/* Form Elements */
+
+input, select, textarea {
+    font: inherit;
+}
+
+/* Hide Inactive Pages */
+
+[hidden] {
+    display: none !important;
+}
+
+/* Demonstration Information */
+
+.demo-note {
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 15px;
+}
