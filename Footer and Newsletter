@@ -1,0 +1,124 @@
+
+<!-- FOOTER SECTION -->
+
+<footer class="footer">
+
+    <div class="container footer-grid">
+
+        <!-- Website Information -->
+
+        <div>
+
+            <h3>✦ ThriveLocal</h3>
+
+            <p>
+                Your local place to find support,
+                connection and simple ways to feel well.
+            </p>
+
+        </div>
+
+
+        <!-- Quick Links -->
+
+        <div>
+
+            <h3>Quick Links</h3>
+
+            <button data-page="home">Home</button>
+
+            <button data-page="services">Services</button>
+
+            <button data-page="activities">Events</button>
+
+            <button data-page="stories">Community News</button>
+
+            <button data-page="support">Contact</button>
+
+        </div>
+
+
+        <!-- Contact Information -->
+
+        <div>
+
+            <h3>Contact &amp; Access</h3>
+
+            <p>Coventry, United Kingdom</p>
+
+            <p>0800 123 4567 (placeholder)</p>
+
+            <p>support@example.com</p>
+
+            <p>Monday – Friday: 9am – 5pm</p>
+
+        </div>
+
+
+        <!-- Newsletter -->
+
+        <div>
+
+            <h3>Thrive With Us</h3>
+
+            <p>
+                Get updates about community activities
+                and wellbeing services.
+            </p>
+
+            <form id="newsletter-form">
+
+                <label for="newsletter-email">
+                    Email Address
+                </label>
+
+                <div class="newsletter">
+
+                    <input type="email"
+                        id="newsletter-email"
+                        name="email"
+                        placeholder="Your email address"
+                        required>
+
+                    <button type="submit"
+                        aria-label="Subscribe to newsletter">
+                        →
+                    </button>
+
+                </div>
+
+                <p id="newsletter-status" role="status"></p>
+
+            </form>
+
+            <small>Demo only. Use test details.</small>
+
+        </div>
+
+    </div>
+
+
+    <!-- Copyright -->
+
+    <div class="container footer-bottom">
+
+        <span>© 2026 ThriveLocal</span>
+
+        <span>Educational Project – 505IT</span>
+
+        <button data-page="home">
+            Back to top ↑
+        </button>
+
+    </div>
+
+</footer>
+
+
+<!-- JavaScript Connection -->
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
