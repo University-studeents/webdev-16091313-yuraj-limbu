@@ -1,0 +1,175 @@
+
+/* =========================
+   HEADER AND NAVIGATION
+========================= */
+
+/* Top Information Bar */
+
+.notice {
+    background: var(--navy);
+    color: var(--white);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 5%;
+    font-size: 13px;
+    gap: 15px;
+}
+
+/* Main Header */
+
+header {
+    background: var(--white);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 15px rgba(23, 45, 70, 0.08);
+}
+
+/* Navigation Container */
+
+.nav-shell {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    min-height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+/* Website Logo */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: none;
+    border: none;
+    text-align: left;
+    color: var(--navy);
+    flex-shrink: 0;
+}
+
+.logo-mark {
+    width: 46px;
+    height: 46px;
+    background: linear-gradient(
+        135deg, var(--navy), var(--blue)
+    );
+    color: var(--gold);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    box-shadow: var(--shadow);
+}
+
+.logo strong {
+    display: block;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.logo small {
+    display: block;
+    color: var(--blue);
+    font-size: 12px;
+}
+
+/* Navigation Links */
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+nav button {
+    background: none;
+    border: none;
+    color: var(--navy);
+    font-size: 14px;
+    font-weight: 600;
+    padding: 12px 0;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+/* Navigation Hover Effects */
+
+nav button::after {
+    content: "";
+    position: absolute;
+    bottom: 4px;
+    left: 0;
+    width: 0;
+    height: 3px;
+    border-radius: 5px;
+    background: var(--gold);
+    transition: width 0.3s ease;
+}
+
+nav button:hover {
+    color: var(--blue);
+}
+
+nav button:hover::after,
+nav button.active::after {
+    width: 100%;
+}
+
+nav button.active {
+    color: var(--blue);
+}
+
+/* Activity Booking Button */
+
+.nav-cta {
+    background: var(--blue);
+    color: var(--white);
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+    box-shadow: var(--shadow);
+    transition: all 0.3s ease;
+}
+
+.nav-cta:hover {
+    background: var(--navy);
+    transform: translateY(-3px);
+}
+
+/* Mobile Menu Button */
+
+.menu-button {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--navy);
+    font-size: 28px;
+    padding: 8px;
+}
+
+/* Accessibility Skip Link */
+
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 15px;
+    background: var(--gold);
+    color: var(--navy);
+    padding: 12px 20px;
+    border-radius: 8px;
+    z-index: 2000;
+    font-weight: bold;
+}
+
+.skip-link:focus {
+    top: 10px;
+}
